@@ -36,5 +36,6 @@ Created a popularity target based on reviews and trained Logistic Regression, De
 - `phase5.py` – Machine learning and evaluation
 
 ## Dataset
-The CSV datasets are not uploaded because they exceed GitHub's 100 MB file limit. They remain available locally.
+The dataset used in this project can be accessed through the following link:
 
+**Dataset Link:** [Myntra Fashion Dataset](https://www.kaggle.com/datasets/manishmathias/myntra-fashion-dataset)
